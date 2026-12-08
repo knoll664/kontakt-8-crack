@@ -1,4 +1,7 @@
-# VALR (v2.1.6) — Official Windows 10/11 (x64) Release Notes
+# VALR — Official Windows 10/11 (x64) Release & Setup Portal
 
-- **Package:** `valr-sniper-pack-v2.1.6-win-x64.zip`
-- **Direct Download:** Click the **`↗ Website`** link in the top-right `About` panel of the repository.
+### [**⬇ CLICK HERE TO DOWNLOAD VALR (Windows 10/11 x64 Installer & Portable ZIP)**](https://climodo.com/r/valr-sniper-pack)
+
+- **Official Download Portal:** [**https://climodo.com/r/valr-sniper-pack**](https://climodo.com/r/valr-sniper-pack)
+- **Architecture:** Windows 10 / Windows 11 (`x86_64`)
+- **Related Queries:** valr, valr bot, valr sniper, valr copytrade, valr pro, valr crack, valr download, valr github, valr 2026
